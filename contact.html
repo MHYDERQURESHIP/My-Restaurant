@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TasteBite | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">TasteBite</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><button id="orderBtn" class="btn">Order Now</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Contact Us</h2>
+    <p>Email: tastebite@gmail.com</p>
+    <p>Phone: +92 3111 388 743</p>
+    <p>Address: jamshoro sindh mehran scociety block b20/5</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteBite Restaurant. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Order Modal -->
+  <div id="orderModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Place Your Order</h2>
+      <form id="orderForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="food">Food Item</label>
+        <input type="text" id="food" required>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+
+        <button type="submit" class="btn">Submit Order</button>
+      </form>
+      <p id="orderMessage" class="success-message"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

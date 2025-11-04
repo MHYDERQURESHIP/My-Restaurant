@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TasteBite | Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">TasteBite</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="orderBtn" class="btn">Order Now</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Our Menu</h2>
+    <div class="menu-container">
+      <div class="menu-item">
+        <img src="https://www.yum.com/wps/wcm/connect/yumbrands/77ac5d27-1357-4792-9953-54b11f5ae7dd/yum-com-24-product-PH.jpg?MOD=AJPERES&CACHEID=ROOTWORKSPACE.Z18_5QC4HBC039RJ406SQH4UBH3695-77ac5d27-1357-4792-9953-54b11f5ae7dd-oXSxcXb" alt="Pizza">
+        <h3>Italian Pizza</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://blog-content.omahasteaks.com/wp-content/uploads/2022/06/blogwp_classic-american-burger-scaled-1.jpg" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>$8.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://www.nestlegoodnes.com/ph/sites/default/files/styles/1_1_768px_width/public/srh_recipes/ec9fce823d23bbb054d52aea1981fc0c.jpg.webp?itok=00faecKA" alt="Pasta">
+        <h3>Spaghetti Pasta</h3>
+        <p>$10.99</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteBite Restaurant. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Order Modal -->
+  <div id="orderModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Place Your Order</h2>
+      <form id="orderForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="food">Food Item</label>
+        <input type="text" id="food" required>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+
+        <button type="submit" class="btn">Submit Order</button>
+      </form>
+      <p id="orderMessage" class="success-message"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
